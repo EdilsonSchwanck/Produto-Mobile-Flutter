@@ -1,0 +1,28 @@
+name: produto
+description: "Aplicativo de gestão de produtos."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.0
+
+dependencies:
+  equatable: ^3.0.0
+  flutter:
+    sdk: flutter
+  flutter_bloc: ^9.1.2
+  flutter_localizations:
+    sdk: flutter
+  flutter_secure_storage: ^10.3.4
+  http: ^1.7.0
+  intl: any
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  bloc_test: ^10.0.1
+  mocktail: ^1.0.5
+
+flutter:
+  uses-material-design: true
